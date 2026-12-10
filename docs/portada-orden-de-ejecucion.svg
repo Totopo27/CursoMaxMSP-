@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="568" viewBox="0 0 1120 568" role="img" aria-labelledby="title desc">
+  <title id="title">¿Por qué importa el orden de los cables?</title>
+  <desc id="desc">Esquema de la rama aritmética del laboratorio 01. Al recibir 7, trigger envía primero 7 al inlet derecho de la suma, donde queda guardado. Después envía 7 al izquierdo y la suma emite 14.</desc>
+  <rect width="1120" height="568" rx="14" fill="#131419"/>
+  <g font-family="Consolas, monospace" font-size="16" fill="#c2b0ff">
+    <text x="36" y="39">01 / CUADERNO DE PATCHING</text>
+    <text x="1084" y="39" text-anchor="end" fill="#c5c4ce">MAX/MSP · LABORATORIO 01</text>
+  </g>
+  <path d="M36 59H1084 M36 514H1084" stroke="#41414a"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f8f5f0">
+    <text x="33" y="119" font-size="48" font-weight="700">¿Por qué importa el orden de los cables?</text>
+    <text x="36" y="161" font-size="23" fill="#c6c5cf">Un mismo número llega a las dos entradas de una suma. Solo una la dispara.</text>
+  </g>
+  <rect x="36" y="192" width="568" height="295" rx="10" fill="#1b1b21" stroke="#41414a"/>
+  <text x="57" y="224" fill="#c2b0ff" font-family="Consolas, monospace" font-size="14">ESQUEMA DEL PATCH · ENTRADA 7</text>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M228 289V311" stroke="#c5c4ce"/>
+    <path d="M327 351V394" stroke="#ffab75"/>
+    <path d="M228 351V394" stroke="#bfadff"/>
+    <path d="M228 431V450H317" stroke="#c5c4ce"/>
+  </g>
+  <g stroke="#94929c" fill="#292931">
+    <rect x="210" y="251" width="55" height="38" rx="3"/>
+    <rect x="210" y="311" width="136" height="40" rx="3"/>
+    <rect x="210" y="394" width="136" height="37" rx="3"/>
+  </g>
+  <g fill="#fcfaf6" font-family="Consolas, monospace" font-size="24">
+    <text x="226" y="279">7</text><text x="225" y="339">t i i</text><text x="225" y="420">+</text><text x="329" y="459">14</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="16" font-weight="bold">
+    <text x="342" y="379" fill="#ffab75">01</text><text x="193" y="379" fill="#bfadff">02</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="649" y="245" fill="#ffab75" font-family="Consolas, monospace" font-size="16">01 / ENTRADA DERECHA</text>
+    <text x="647" y="289" fill="#fcfaf6" font-weight="700" font-size="29">Guarda el primer 7.</text>
+    <text x="649" y="323" fill="#c6c5cf" font-size="21">Todavía no hay salida.</text>
+    <text x="649" y="384" fill="#bfadff" font-family="Consolas, monospace" font-size="16">02 / ENTRADA IZQUIERDA</text>
+    <text x="647" y="428" fill="#fcfaf6" font-weight="700" font-size="29">Llega el segundo 7.</text>
+    <text x="649" y="462" fill="#c6c5cf" font-size="21">Ahora la suma emite 14.</text>
+  </g>
+  <g font-family="Consolas, monospace" font-size="15" fill="#c6c5cf">
+    <text x="36" y="547">MÓDULO 1.1 / DATAFLOW</text><text x="1084" y="547" text-anchor="end">trigger: de derecha a izquierda</text>
+  </g>
+</svg>
